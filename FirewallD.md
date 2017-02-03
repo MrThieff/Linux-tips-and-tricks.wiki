@@ -3,3 +3,9 @@
       rule family="ipv4"
       source address="1.2.3.4/32"
       port protocol="tcp" port="4567" accept'
+
+    firewall-cmd --permanent --zone=testing --remove-rich-rule='
+      rule family=ipv4
+      source address=10.0.0.0/24 
+      destination address=192.168.0.10/32 
+      port port=8080-8090 protocol=tcp accept'

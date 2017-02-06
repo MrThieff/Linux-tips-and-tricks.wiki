@@ -10,7 +10,9 @@
     while [ $hour -ge 0 ]; do
         while [ $min -ge 0 ]; do
             while [ $sec -ge 0 ]; do
-                echo "$hour:$min:$sec\033[0K\r"
+                if [ $(($sec % 5)) -eq 0 ]; then
+                    echo "$hour:$min:$sec\033[0K\r"
+                fi
                 sec=$(($sec-1))
                 sleep 1
             done

@@ -9,3 +9,8 @@
       source address=10.0.0.0/24 
       destination address=192.168.0.10/32 
       port port=8080-8090 protocol=tcp accept'
+
+### docker
+   firewall-cmd --permanent --zone=trusted --change-interface=docker0 && /
+   firewall-cmd --permanent --zone=trusted --add-port=4243/tcp && /
+   firewall-cmd --reload

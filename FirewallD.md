@@ -1,8 +1,8 @@
 ### Open port for a specific IP address with firewall-cmd on CentOS:
     firewall-cmd --permanent --zone=public --add-rich-rule='
       rule family="ipv4"
-      source address="1.2.3.4/32"
-      port protocol="tcp" port="4567" accept'
+      source address="172.17.0.1/32"
+      port protocol="tcp" port="666" accept'
 
     firewall-cmd --permanent --zone=testing --remove-rich-rule='
       rule family=ipv4

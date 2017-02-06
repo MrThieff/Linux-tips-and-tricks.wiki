@@ -11,6 +11,6 @@
       port port=8080-8090 protocol=tcp accept'
 
 ### docker
-   firewall-cmd --permanent --zone=trusted --change-interface=docker0 && /
-   firewall-cmd --permanent --zone=trusted --add-port=4243/tcp && /
-   firewall-cmd --reload
+    firewall-cmd --permanent --zone=trusted --change-interface=docker0 && /
+    firewall-cmd --permanent --zone=trusted --add-port=4243/tcp && /
+    firewall-cmd --reload

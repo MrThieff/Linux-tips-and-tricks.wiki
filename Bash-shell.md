@@ -22,3 +22,10 @@
         min=59
         hour=$(($hour-1))
     done
+
+### Get all services
+    #centos
+    systemctl list-unit-files
+    
+    #ubuntu
+    service --status-all

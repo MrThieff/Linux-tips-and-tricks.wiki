@@ -24,8 +24,13 @@
     done
 
 ### Get all services
-    #centos
+    #centos7
     systemctl list-unit-files
     
     #ubuntu
     service --status-all
+
+### Enable|disable service boot on startup
+    #centos7
+    systemctl enable sshd.service
+    systemctl disable sshd.service

@@ -39,4 +39,4 @@
     systemctl disable sshd.service
 
 ### Get folders size
-   du -sh <file_path>
+    du -sh <file_path>

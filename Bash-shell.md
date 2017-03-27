@@ -37,3 +37,6 @@
     #centos7
     systemctl enable sshd.service
     systemctl disable sshd.service
+
+### Get folders size
+   du -sh <file_path>

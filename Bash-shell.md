@@ -40,3 +40,12 @@
 
 ### Get folders size
     du -sh <file_path>
+
+### Rename files
+    for from in \'op_*.csv\';do
+        echo "Original name: ${from}";
+        to=${from#"'"}
+        to=${to%"'"}
+        mv $from $to;
+        echo "Renamed to: ${to}";
+    done

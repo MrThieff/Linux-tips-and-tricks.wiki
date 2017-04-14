@@ -36,7 +36,10 @@
 ### Enable|disable service boot on startup
     #centos7
     systemctl enable sshd.service
+    chkconfig sshd.service on
+    ---
     systemctl disable sshd.service
+    chkconfig sshd.service off
 
 ### Get folders size
     du -sh <file_path>

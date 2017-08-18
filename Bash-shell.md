@@ -43,6 +43,7 @@
 
 ### Get folders size
     du -sh <file_path>
+    du -s * | sort -n -r
 
 ### Rename files
     for from in \'op_*.csv\';do

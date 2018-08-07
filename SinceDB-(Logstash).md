@@ -12,4 +12,4 @@ Get file path by inode:
 `debugfs -R 'ncheck 526713' /dev/vda1`
 
 
-Get file paths by iNode (from sinceDB file):
+Get file paths by iNode (from sinceDB file): https://github.com/MrThieff/Linux-tips-and-tricks/blob/master/get-filepaths-from-since-db.sh

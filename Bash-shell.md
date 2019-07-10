@@ -53,3 +53,6 @@
         mv $from $to;
         echo "Renamed to: ${to}";
     done
+
+### Look at the console for the service
+    journalctl -f -u logstash -n 100

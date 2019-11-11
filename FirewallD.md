@@ -16,9 +16,11 @@
     firewall-cmd --reload
 
 ### reassigne interface
-```firewall-cmd --zone=public --remove-interface=eth1 &&\
+```
+firewall-cmd --zone=public --remove-interface=eth1 &&\
 firewall-cmd --zone=public --remove-interface=eth1 --permanent &&\
 firewall-cmd --zone=internal --add-interface=eth1 &&\
 firewall-cmd --zone=internal --add-interface=eth1 --permanent &&\
 firewall-cmd --reload &&\
-firewall-cmd --list-all-zones```
+firewall-cmd --list-all-zones
+```

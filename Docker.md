@@ -1,1 +1,4 @@
-###docker ps
+### Kill all docker:
+`docker rm $(docker ps -a -q)`
+
+`docker rmi -f $(docker images -q)`

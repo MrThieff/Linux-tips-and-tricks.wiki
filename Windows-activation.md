@@ -1,5 +1,5 @@
 ###  Windows activation
-1. Run CMD as Administrator
+Run CMD as Administrator:
 	#slmgr /skms kms.digiboy.ir 
 	slmgr /skms kms.loli.best
 	slmgr /ipk YTMG3-N6DKC-DKB77-7M9GH-8HVX7

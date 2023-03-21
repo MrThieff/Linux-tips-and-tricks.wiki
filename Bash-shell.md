@@ -59,4 +59,5 @@
 
 ### Archiving
     tar -czf arch.tar.gz ./* --exclude-vcs --exclude "./node_modules" --exclude "./tests" --exclude "./package-lock.json"
+
     tar -mxzf arch.tar.gz -C folder 
